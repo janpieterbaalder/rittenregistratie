@@ -24,7 +24,7 @@ export function lookupDistance(from, to) {
 }
 
 export function saveCustomDistance(from, to, km) {
-  // Schrijft naar Supabase (of localStorage als fallback) + update in-memory cache
+  // Slaat op in localStorage + update in-memory cache
   saveCustomDistanceRemote(from, to, km)
 }
 
