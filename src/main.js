@@ -646,7 +646,7 @@ function renderDataView() {
   locContainer.querySelectorAll('.loc-delete-btn').forEach(btn => {
     btn.addEventListener('click', async () => {
       const name = btn.dataset.name
-      if (!confirm(`Weet je zeker dat je "${name}" wilt verwijderen? Dit verwijdert ook alle bijbehorende afstanden uit Supabase.`)) return
+      if (!confirm(`Weet je zeker dat je "${name}" wilt verwijderen? Dit verwijdert ook alle bijbehorende afstanden.`)) return
       try {
         await deleteLocationRemote(name)
         renderDataView()
